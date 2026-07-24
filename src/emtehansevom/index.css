@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "vazir";
+ overflow-x: hidden;
+}
+@font-face {
+  font-family: "vazir";
+  src: url("font/vazir-font-v18.0.0/Farsi-Digits/Vazir-Bold-FD.woff")
+    format("woff");
+  src: url("font/vazir-font-v18.0.0/Farsi-Digits/Vazir-Bold-FD.woff2")
+    format("woff2");
+    
+}
+.valed {
+  grid-template-areas:
+    "header header header"
+    "content content content"
+    "footer footer footer";
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  display: grid;
+  gap: 20px;
+}
+.header {
+  padding: 15px;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  text-align: center;
+  grid-area: header;
+  
+}
+.header a {
+  text-decoration: none;
+  color: rgb(135, 135, 135);
+  transition: all 0.5s ease;
+  margin-top: 20px;
+}
+.header a:hover {
+  color: #003cff;
+}
+.menu{
+    display: flex;
+    gap: 100px;
+}
+
+.tamas{
+    display: flex;
+}
+.button1{
+    padding: 10px;
+    border-radius: 12px;
+    background-color: #003cff;
+    color: white;
+    font-family: 'vazir';
+    border: none;
+    transition: all 0.4s ease;
+}
+.button1:hover{
+    background-color: #0830b3;
+    color: white;
+}
+.btn-sherkat{
+    font-size: 10px;
+    border: none;
+    background-color: #003cff;
+    color: rgb(0, 0, 0);
+    padding: 3px;
+    border-radius: 12px;
+    font-family: "vazir";
+    transition: all 0.4s ease;
+}
+.btn-sherkat:hover{
+    color: white;
+    background-color: #0830b3;
+}
+
+.content{
+    grid-area: content;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+   
+}
+.section1{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+   
+}
+
+
+.mohtava-sec h1{
+  font: bolder;
+  color: black;
+  font-size: 60px;
+}
+.mohtava-sec p{
+  color: rgb(178, 177, 177);
+   margin-right: -100px;
+}
+.button2{
+ margin-right: -200px;
+    font-family: "vazir";
+    border: none;
+    background-color: rgb(210, 228, 230);
+    color: black;
+   height: 50px;
+    padding: 10px;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+    animation-delay: 1.2s;
+}
+.button2:hover{
+    color: white;
+    background-color: #003cff;
+}
+.button3{
+  border: none;
+  font-family: "vazir";
+  color: white;
+  background-color: #003cff;
+  padding: 5px;
+  border-radius: 16px;
+  transition: all 0.5s ease;
+}
+.button3:hover{
+ background-color: #0830b3;
+}
+.button4{
+    border: none;
+  font-family: "vazir";
+  color: rgb(60, 60, 60);
+  background-color: rgb(193, 209, 223);
+  padding: 5px;
+  border-radius: 16px;
+  transition: all 0.5s ease;
+}
+.button4:hover{
+  background-color: #0830b3;
+  color: white;
+}
+
+.section2{
+  display: flex;
+
+}
+.blue{
+  border-bottom-right-radius: 12px;
+  border-top-right-radius: 12px;
+  padding: 20px;
+  width: 35%;
+ background-color: #003cff;
+}
+.blue h2{
+  color: white;
+}
+.blue p{
+  font-size: small;
+  color: rgb(218, 218, 219);
+}
+.black{
+  background-color: black;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  color: white;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  border-bottom-left-radius: 12px;
+  border-top-left-radius: 12px;
+}
+.black p{
+  color: rgb(187, 187, 187);
+  font-size: small;
+}
+.black h4{
+  font-size: larger;
+}
+.pro{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+}
+.button5{
+  border: none;
+  border-radius: 40%;
+  background-color: #003cff;
+  color: white;
+  padding: 10px;
+  font-family: "vazir";
+  width: 50px;
+}
+.button6{
+   border: none;
+  border-radius: 40%;
+  background-color: #dddddd;
+  color: rgb(86, 85, 85);
+  padding: 10px;
+  font-family: "vazir";
+}
+.mashins{
+  display: grid;
+}
+.avalin{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+}
+.cars{
+  border: 1px solid #000000;
+  border-radius: 12px;
+  display: grid;
+  text-align: start;
+  padding: 10px;
+  width: 24rem;
+  transition: all 0.5s ease;
+}
+.cars:hover{
+  border: 1px solid #003cff;
+  transform: translateY(-14px);
+}
+
+.cars2{
+    border: 1px solid #000000;
+  border-radius: 12px;
+  display: grid;
+  text-align: start;
+  padding: 10px;
+  width: 24rem;
+  transition: all 0.5s ease;
+}
+
+.cars2:hover{
+   border: 1px solid #003cff;
+  transform: translateY(-14px);
+}
+.dovom{
+  display: flex;
+  gap: 30px;
+  margin-top: 100px;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.about{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+.about-card{
+  transition: all 0.5s ease;
+}
+.about-card:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 3px 3px #003cff;
+}
+.footer{
+  grid-area: footer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  color: white;
+  margin-top: 140px;
+  background: linear-gradient(to right, #003cff , #000000,  #003cff);
+}
+.left p {
+  color: #bdbdbd;
+}
